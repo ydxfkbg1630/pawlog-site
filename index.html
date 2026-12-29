@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="毛球记 PawLog，鸿蒙离线宠物健康手账。宠物健康手账。">
+<title>宠物健康手账 · 毛球记 PawLog</title><style>
+*{box-sizing:border-box}
+body{margin:0;color:#432c24;background:#fffaf1;font:16px/1.82 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+a{color:#9b401e;text-decoration-thickness:1px;text-underline-offset:.3em}
+a:focus-visible{outline:3px solid #086b5e;outline-offset:5px}
+header,footer,main{margin:auto;width:min(1080px,89%)}
+header,footer,.brand{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header{padding:24px 0;border-bottom:1px solid #ebdfcf}
+.brand{font-size:21px;font-weight:750;line-height:1.2;text-decoration:none;color:#432c24}
+.brand svg{border-radius:14px}
+.brand small{font-size:15px;color:#b2502b}
+footer{padding:24px 0 36px;color:#735646;border-top:1px solid #ebdfcf;font-size:14px;flex-wrap:wrap}
+.intro,.notes{display:grid;grid-template-columns:1fr 1fr;gap:5%}
+.intro{align-items:center;padding:56px 0}
+.tag{color:#146657;font-size:14px;font-weight:bold;letter-spacing:.08em}
+h1,h2,p{margin:0}
+h1{font-size:clamp(36px,5vw,66px);letter-spacing:-.05em;line-height:1.23;margin:16px 0 24px}
+em{color:#bd4e29;font-style:normal}
+h2{font-size:21px;margin-bottom:8px}
+p{color:#715446}
+.intro p{max-width:26em;font-size:17px}
+.cta{display:inline-block;background:#235d52;color:white;font-weight:bold;padding:12px 24px;border-radius:40px;margin-top:28px;text-decoration:none}
+.cta:hover{background:#18483f}
+figure{margin:0;position:relative;padding:4%}
+figure svg{display:block;width:100%;height:auto}
+figcaption{position:absolute;bottom:8%;left:10%;background:#fffdf8;padding:14px 24px;border-radius:20px;box-shadow:0 8px 25px #76471a1b;font-size:14px;line-height:1.7}
+figcaption b{display:block;color:#146657;font-size:20px}
+.notes{grid-template-columns:repeat(3,1fr);gap:36px;padding-bottom:60px}
+.notes section{padding-top:18px;border-top:2px solid #f0d3b4}
+.notes span{display:block;color:#b54b25;font-size:14px;letter-spacing:.1em;font-weight:750;margin:0 0 9px}
+article{max-width:740px;margin:50px auto 68px}
+article h1{font-size:clamp(26px,4vw,38px);line-height:1.4}
+article h2{font-size:20px;margin-top:32px}
+article p{font-size:16.5px;overflow-wrap:anywhere}
+article aside{padding:20px 24px;margin:24px 0;border-radius:16px;color:#195343;background:#e8f3e7;font-weight:650}
+article nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}
+@media(max-width:720px){.intro,.notes{grid-template-columns:1fr;gap:28px;padding:35px 0}.notes{padding-top:0}.brand{gap:7px;font-size:19px}.brand small{font-size:12px}header{font-size:14px;padding:16px 0}figure{max-width:460px;margin:auto}figcaption{padding:10px 17px}article{margin-top:32px}.brand svg{width:36px;height:36px}h1{font-size:clamp(34px,10.8vw,56px)}.intro p{font-size:16px}}
+@media(max-width:370px){.brand small{display:none}}
+</style></head>
+<body id="top"><header><a class="brand" href="index.html"><svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" aria-hidden="true" viewBox="0 0 1024 1024">
+<title>毛球记 · PawLog</title>
+<defs>
+<linearGradient id="oat" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1024"><stop stop-color="#FFF8E9"/><stop offset="1" stop-color="#FFE7BE"/></linearGradient>
+<linearGradient id="toes" gradientUnits="userSpaceOnUse" x1="0" y1="162" x2="0" y2="530"><stop stop-color="#EC9854"/><stop offset="1" stop-color="#DD672F"/></linearGradient>
+<linearGradient id="pad" gradientUnits="userSpaceOnUse" x1="0" y1="447" x2="0" y2="837"><stop stop-color="#F68B58"/><stop offset="1" stop-color="#E66043"/></linearGradient>
+<linearGradient id="heart" gradientUnits="userSpaceOnUse" x1="0" y1="542" x2="0" y2="741"><stop stop-color="#FFFAEB"/><stop offset="1" stop-color="#FFF1D5"/></linearGradient>
+</defs>
+<g id="oat-art" fill="url(#oat)">
+<rect width="44" height="44" aria-hidden="true"/>
+</g>
+<g id="toes-art" fill="url(#toes)">
+<ellipse cx="234" cy="424" rx="80" ry="112" transform="rotate(-32 234 424)"/>
+<ellipse cx="409" cy="283" rx="87" ry="120" transform="rotate(-13 409 283)"/>
+<ellipse cx="615" cy="283" rx="87" ry="120" transform="rotate(13 615 283)"/>
+<ellipse cx="790" cy="424" rx="80" ry="112" transform="rotate(32 790 424)"/>
+</g>
+<g id="pad-art" fill="url(#pad)">
+<path d="M512 447 C428 447 396 512 343 567 C297 615 253 640 253 714 C253 798 316 851 400 832 C457 819 472 805 512 805 C552 805 567 819 624 832 C708 851 771 798 771 714 C771 640 727 615 681 567 C628 512 596 447 512 447 Z"/>
+</g>
+<g id="heart-art" fill="url(#heart)">
+<path d="M512 741 C500 741 404 681 392 624 C377 551 459 518 504 566 Q512 575 520 566 C565 518 647 551 632 624 C620 681 524 741 512 741 Z"/>
+</g>
+</svg>
+毛球记 <small>PawLog</small></a><a href="privacy.html">隐私政策与用户协议</a></header>
+<main><div class="intro"><div><div class="tag">HarmonyOS NEXT　/　宠物健康手账</div>
+<h1>从它到家的<br><em>第一天</em>记起。</h1>
+<p>给小猫办张居民证，给小狗记下今天的体重。下次驱虫还有几天，看看桌面就知道。</p>
+<a class="cta" href="privacy.html">了解档案如何保存在本机　→</a></div>
+<figure>
+<svg viewBox="0 0 480 435" role="img" aria-label="奶糖是一只抱着尾巴打盹的橘猫">
+<path fill="#ffe0ac" d="M38 190Q76 16 258 22C468 17 516 262 388 385Q317 457 144 402Q-21 354 38 190"/>
+<circle cx="133" cy="91" r="37" fill="#fff3d9"/>
+<path d="M348 305C470 280 457 178 425 181S416 260 353 248" stroke="#d3672c" stroke-width="36" fill="none" stroke-linecap="round"/>
+<path d="M150 321C77 279 155 144 297 191C392 210 424 340 343 352Q205 377 150 321" fill="#ed8b3c"/>
+<path d="M321 209q-9 45-25 52M351 230q-4 29-15 42" fill="none" stroke="#cb622b" stroke-width="12" stroke-linecap="round"/>
+<path d="M126 193Q114 89 132 90Q147 90 192 128Q229 117 260 129Q315 80 326 91Q336 102 323 185C380 305 121 325 111 225Q110 201 126 193" fill="#f49c4c"/>
+<path d="M143 158L140 113L175 140M280 140L315 111L309 156" fill="#f97963"/>
+<path d="M204 130l6 21M226 129l1 27M249 130l-4 21" stroke="#d5752b" stroke-width="10" stroke-linecap="round"/>
+<path d="M109 226Q127 193 182 220Q223 187 263 219Q323 192 332 226Q313 289 220 286Q133 286 109 226" fill="#fff1d1"/>
+<g fill="#fc9c7e"><ellipse cx="151" cy="228" rx="16" ry="9"/><ellipse cx="290" cy="228" rx="16" ry="9"/></g>
+<g stroke="#543129" stroke-width="6" fill="none" stroke-linecap="round">
+<path d="M156 199q17 18 33 0M251 199q17 18 33 0M203 232q8 10 17-2q10 11 18 1"/>
+<path d="M213 221h14l-7 6z" fill="#543129"/>
+<path d="M123 221l-34-6m36 20-34 5m225-18 34-7m-36 20 34 6" stroke-width="4"/>
+</g>
+<path d="M172 303q111 46 187 14" stroke="#fff1d1" stroke-width="51" stroke-linecap="round" fill="none"/>
+<path d="M366 75q0-23 20-23q15 0 15 23q0-23 17-23q19 0 19 22q0 18-36 44q-35-25-35-43" fill="#de6347" transform="rotate(12 401 84)"/>
+<path d="M67 135q3 26 23 28q-20 3-23 29q-3-26-23-29q20-2 23-28M364 361q3 20 20 22q-17 2-20 22q-3-20-20-22q17-2 20-22" fill="#fffaf1"/>
+</svg>
+<figcaption>奶糖的相伴日历 · 示例<b>一起生活的第 826 天</b></figcaption></figure>
+</div>
+<div class="notes">
+<section><span>01　纪念</span><h2>给新居民留张照片</h2><p>填好生日和到家日，选一张最像它的照片。生成的纪念海报由你决定分享给谁。</p></section>
+<section><span>02　日常</span><h2>把下一次护理放在桌面</h2><p>打卡后按周期计算下次日期。免费 2×2 卡片看年龄和驱虫，Pro 4×2 卡片看三项护理倒计时。</p></section>
+<section><span>03　就诊</span><h2>把变化讲给兽医听</h2><p>逐次记下体重和身体变化。Pro 可生成就诊速览。健康建议仅供参考，请遵兽医医嘱。</p></section>
+</div></main><footer><span>© 2026　毛球记 · PawLog</span><a href="privacy.html">隐私政策与用户协议</a><a href="#top">回到顶部 ↑</a></footer></body></html>
